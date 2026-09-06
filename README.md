@@ -42,8 +42,7 @@ quad: banked, forward-flight handling.
 Scratch-built from foamboard sheets, then fitted out for FPV: camera on a
 pan servo so I could look around in flight, Eagle Tree Vector flight
 controller with OSD, GPS embedded in one wing with the receiver in the other
-to keep them apart, VTX mounted as far aft as the CG allowed. Took off and
-landed in full FPV.
+to keep them apart, VTX mounted as far aft as the CG allowed.
 
 → [Full build notes](builds/spitfire-fpv/)
 
@@ -83,10 +82,9 @@ I've used it mostly for range testing and autonomous waypoint missions.
 Off-the-shelf and unmodified, and kept here on purpose: a closed, integrated
 platform is a different discipline from the builds above. OcuSync digital
 link, GNSS positioning, vision-based obstacle sensing and precision landing,
-3-axis gimbal. I've run every flight mode it has — waypoints, ActiveTrack,
-TapFly, return-to-home — mostly to understand how a production autopilot
-behaves at the edges rather than to shoot video. It's the aircraft I reach
-for when the goal is reliable footage instead of a project.
+3-axis gimbal. I've run every flight mode it has: waypoints, ActiveTrack,
+TapFly, return-to-home. It's the aircraft I reach
+for when the goal is reliable footage.
 
 → [Full build notes](builds/dji-mavic/)
 
