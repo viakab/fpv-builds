@@ -39,7 +39,7 @@ printed in PLA. All-up weight ~75 g on a 2S 800 mAh LiPo.
 
 ## Status
 
-Flown regularly until. Currently under maintenance and rebuild.
+Flown regularly.
 
 ## Flight footage
 
